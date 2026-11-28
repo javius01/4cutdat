@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>4 Cut Dat | Barbershop</title>
+  <meta name="description" content="4 Cut Dat — fresh cuts, clean fades, sharp lineups. Book your next cut online." />
+  <link rel="canonical" href="https://4cutdat.com/" />
+  <meta property="og:title" content="4 Cut Dat | Barbershop" />
+  <meta property="og:description" content="Fresh cuts, clean fades, sharp lineups. Book your next cut online." />
+  <meta property="og:url" content="https://4cutdat.com/" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0e0e0e" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="nav" id="top">
+    <a href="#top" class="logo" aria-label="4 Cut Dat home">
+      <span class="logo-mark">4</span><span class="logo-text">CUT DAT</span>
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#hours">Hours</a>
+      <a href="#book" class="btn btn-small">Book Now</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="pole" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <p class="eyebrow">Barbershop &bull; Est. 2026</p>
+        <h1>Fresh cuts.<br /><span>Clean fades.</span><br />No excuses.</h1>
+        <p class="lead">Walk in looking regular. Walk out looking like you meant it.</p>
+        <div class="hero-cta">
+          <a href="#book" class="btn">Book Your Cut</a>
+          <a href="#services" class="btn btn-ghost">See Prices</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="section-head">
+        <p class="eyebrow">What we do</p>
+        <h2>Services</h2>
+      </div>
+      <ul class="menu">
+        <li><div><h3>Classic Cut</h3><p>Scissor or clipper cut, styled to finish.</p></div><span class="price">$25</span></li>
+        <li><div><h3>Skin Fade</h3><p>Low, mid, or high — blended clean.</p></div><span class="price">$30</span></li>
+        <li><div><h3>Cut + Beard</h3><p>Full cut with beard shape-up and line.</p></div><span class="price">$40</span></li>
+        <li><div><h3>Lineup / Edge-Up</h3><p>Sharp hairline and edges between cuts.</p></div><span class="price">$15</span></li>
+        <li><div><h3>Beard Trim</h3><p>Shape, trim, and razor line.</p></div><span class="price">$15</span></li>
+        <li><div><h3>Kids Cut</h3><p>12 and under.</p></div><span class="price">$20</span></li>
+      </ul>
+      <p class="note">Prices are placeholders — update in <code>index.html</code>.</p>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="eyebrow">The shop</p>
+          <h2>Built on the details.</h2>
+          <p>At 4 Cut Dat, every cut gets the same attention — whether it's your first visit or your fiftieth. Good conversation, good music, and a chair you'll want to come back to.</p>
+          <div class="stats">
+            <div><strong>10+</strong><span>Years cutting</span></div>
+            <div><strong>5&#9733;</strong><span>Client rated</span></div>
+            <div><strong>7</strong><span>Days a week</span></div>
+          </div>
+        </div>
+        <div class="about-card" aria-hidden="true">
+          <span>4</span>
+          <small>CUT DAT</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOURS / LOCATION -->
+    <section class="section" id="hours">
+      <div class="info-grid">
+        <div class="info-card">
+          <p class="eyebrow">Hours</p>
+          <h2>When we're open</h2>
+          <dl class="hours">
+            <div><dt>Mon – Fri</dt><dd>9:00 AM – 7:00 PM</dd></div>
+            <div><dt>Saturday</dt><dd>8:00 AM – 6:00 PM</dd></div>
+            <div><dt>Sunday</dt><dd>By appointment</dd></div>
+          </dl>
+        </div>
+        <div class="info-card">
+          <p class="eyebrow">Find us</p>
+          <h2>Location</h2>
+          <address>
+            123 Main Street<br />
+            Your City, ST 00000
+          </address>
+          <p><a href="tel:+10000000000" class="link">(000) 000-0000</a></p>
+          <p><a href="https://maps.google.com/?q=123+Main+Street" target="_blank" rel="noopener" class="link">Get directions &rarr;</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="section book" id="book">
+      <div class="section-head">
+        <p class="eyebrow">Reserve your chair</p>
+        <h2>Book a Cut</h2>
+        <p class="lead">Online booking is coming soon. For now, send a request and we'll confirm your time.</p>
+      </div>
+      <!--
+        Booking form — currently front-end only.
+        Next step: POST to /api/book (Vercel serverless function) that forwards
+        to Telegram and/or creates a calendar event.
+      -->
+      <form class="book-form" id="book-form" novalidate>
+        <label>Name<input type="text" name="name" required autocomplete="name" /></label>
+        <label>Phone<input type="tel" name="phone" required autocomplete="tel" /></label>
+        <label>Service
+          <select name="service" required>
+            <option value="">Choose a service</option>
+            <option>Classic Cut</option>
+            <option>Skin Fade</option>
+            <option>Cut + Beard</option>
+            <option>Lineup / Edge-Up</option>
+            <option>Beard Trim</option>
+            <option>Kids Cut</option>
+          </select>
+        </label>
+        <label>Preferred date<input type="date" name="date" required /></label>
+        <label>Preferred time<input type="time" name="time" required /></label>
+        <label class="full">Notes<textarea name="notes" rows="3" placeholder="Anything we should know?"></textarea></label>
+        <button type="submit" class="btn full">Request Appointment</button>
+        <p class="form-status full" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#top" class="logo"><span class="logo-mark">4</span><span class="logo-text">CUT DAT</span></a>
+    <div class="social">
+      <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://facebook.com/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+    </div>
+    <p>&copy; <span id="year"></span> 4 Cut Dat. All rights reserved.</p>
+  </footer>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>
